@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Need same-day gas stove or appliance repair from Mira Road to Bandra? Quick Repair Wala offers Skill India certified service with 27 years of trust. Call now!">
+    <meta name="keywords" content="Gas stove repair Mira Road, AC service Bandra, Same day appliance repair Mumbai, Quick Repair Wala, Gas repair services">
+    <meta name="author" content="Quick Repair Wala">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Quick Repair Wala - Mumbai's Trusted Appliance Experts">
+    <meta property="og:description" content="Same-day gas stove & appliance repair from Mira Road to Bandra. 27 years of family trust. Call 7400105187">
+    <meta property="og:image" content="logo.png">
+    
+    <title>Quick Repair Wala | Gas Stove & Appliance Repair Mumbai - Same Day Service</title>
+    
+    <!-- Tailwind CSS 4.0 CDN -->
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <style>
+        :root {
+            --navy-blue: #1a365d;
+            --bright-cyan: #00b4d8;
+            --cyan-light: #90e0ef;
+        }
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-primary {
+            background: linear-gradient(135deg, var(--navy-blue) 0%, #2d5a87 100%);
+        }
+        
+        .text-gradient {
+            background: linear-gradient(135deg, var(--navy-blue) 0%, var(--bright-cyan) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .glow-cyan {
+            box-shadow: 0 0 20px rgba(0, 180, 216, 0.3);
+        }
+        
+        .glow-cyan:hover {
+            box-shadow: 0 0 30px rgba(0, 180, 216, 0.5);
+        }
+        
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        
+        .animate-fade-in-up-delayed {
+            animation: fadeInUp 0.8s ease-out 0.3s forwards;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease-out;
+        }
+        
+        .scroll-reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(0, 180, 216, 0.25);
+        }
+        
+        .whatsapp-float {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 1000;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--bright-cyan);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .bento-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .bento-wide {
+                grid-column: span 2;
+            }
+        }
+
+        /* Hero Services Visual Styles */
+        .hero-services-showcase {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 0.75rem;
+            margin-top: 2rem;
+        }
+
+        .hero-service-item {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 1rem;
+            padding: 1rem 0.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .hero-service-item:hover {
+            background: rgba(0, 180, 216, 0.3);
+            transform: translateY(-5px);
+            border-color: rgba(0, 180, 216, 0.5);
+        }
+
+        .hero-service-item:nth-child(1) { animation-delay: 0s; }
+        .hero-service-item:nth-child(2) { animation-delay: 0.2s; }
+        .hero-service-item:nth-child(3) { animation-delay: 0.4s; }
+        .hero-service-item:nth-child(4) { animation-delay: 0.6s; }
+        .hero-service-item:nth-child(5) { animation-delay: 0.8s; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        .character-illustration {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 0.5rem;
+            background: linear-gradient(135deg, #00b4d8 0%, #90e0ef 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(0, 180, 216, 0.4);
+        }
+
+        .character-illustration svg {
+            width: 28px;
+            height: 28px;
+            color: white;
+        }
+
+        .hero-service-label {
+            font-size: 0.65rem;
+            font-weight: 600;
+            color: white;
+            line-height: 1.2;
+        }
+
+        @media (min-width: 768px) {
+            .hero-services-showcase {
+                grid-template-columns: repeat(5, 1fr);
+                gap: 1rem;
+                margin-top: 2.5rem;
+            }
+
+            .hero-service-item {
+                padding: 1.25rem 0.75rem;
+            }
+
+            .character-illustration {
+                width: 64px;
+                height: 64px;
+            }
+
+            .character-illustration svg {
+                width: 36px;
+                height: 36px;
+            }
+
+            .hero-service-label {
+                font-size: 0.75rem;
+            }
+        }
+
+        /* Character Animation Container */
+        .character-scene {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .character-main {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(0, 180, 216, 0.3);
+            border-radius: 2rem;
+            padding: 2rem;
+            position: relative;
+        }
+
+        .character-action {
+            animation: pulse-glow 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse-glow {
+            0%, 100% { 
+                box-shadow: 0 0 20px rgba(0, 180, 216, 0.3);
+            }
+            50% { 
+                box-shadow: 0 0 40px rgba(0, 180, 216, 0.6);
+            }
+        }
+    </style>
+    
+    <!-- JSON-LD LocalBusiness Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Quick Repair Wala",
+        "image": "https://quickrepairwala.com/logo.png",
+        "telephone": "+91-7400105187",
+        "email": "mohammadmaazchouhan9@gmail.com",
+        "url": "https://quickrepairwala.com",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Mumbai",
+            "addressRegion": "Maharashtra",
+            "addressCountry": "IN"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "19.0760",
+            "longitude": "72.8777"
+        },
+        "areaServed": {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+                "@type": "GeoCoordinates",
+                "latitude": "19.0760",
+                "longitude": "72.8777"
+            },
+            "geoRadius": "50000"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+                "opens": "07:00",
+                "closes": "22:00"
+            }
+        ],
+        "priceRange": "₹₹",
+        "description": "Quick Repair Wala offers same-day gas stove and appliance repair services from Mira Road to Bandra. Skill India certified with 27 years of family trust.",
+        "founder": {
+            "@type": "Person",
+            "name": "Mohammadmaaz Chouhan"
+        },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Appliance Repair Services",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Gas Stove Repair & Service"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "AC Service & Repair"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Chimney Service"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Fridge Repair"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Washing Machine Service"
+                    }
+                }
+            ]
+        }
+    }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 md:h-20">
+                <div class="flex items-center space-x-3">
+                    <img src="logo.png" alt="Quick Repair Wala Logo" class="h-10 md:h-12 w-auto">
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-gray-700 hover:text-[#00b4d8] font-medium transition">Home</a>
+                    <a href="services.html" class="nav-link text-gray-700 hover:text-[#00b4d8] font-medium transition">Services</a>
+                    <a href="about.html" class="nav-link text-gray-700 hover:text-[#00b4d8] font-medium transition">About</a>
+                    <a href="contact.html" class="nav-link text-gray-700 hover:text-[#00b4d8] font-medium transition">Contact</a>
+                    <a href="tel:7400105187" class="gradient-primary text-white px-6 py-2.5 rounded-full font-semibold hover:opacity-90 transition glow-cyan">
+                         Call Now
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden text-gray-700 hover:text-[#00b4d8]">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-4 space-y-3">
+                <a href="index.html" class="block text-gray-700 hover:text-[#00b4d8] font-medium">Home</a>
+                <a href="services.html" class="block text-gray-700 hover:text-[#00b4d8] font-medium">Services</a>
+                <a href="about.html" class="block text-gray-700 hover:text-[#00b4d8] font-medium">About</a>
+                <a href="contact.html" class="block text-gray-700 hover:text-[#00b4d8] font-medium">Contact</a>
+                <a href="tel:7400105187" class="block gradient-primary text-white text-center px-6 py-3 rounded-full font-semibold">
+                    📞 Call Now
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (50ms Threshold) -->
+    <section class="gradient-primary text-white py-16 md:py-24 lg:py-32 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 left-10 w-32 h-32 bg-[#00b4d8] rounded-full blur-3xl"></div>
+            <div class="absolute bottom-20 right-10 w-40 h-40 bg-[#00b4d8] rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+                <!-- Left Column: Headline, CTAs, Trust Badges -->
+                <div class="animate-fade-in-up flex flex-col justify-center">
+                    <p class="text-[#90e0ef] font-semibold text-sm md:text-base mb-3 tracking-wide uppercase">
+                        Mumbai's Trusted Appliance Experts
+                    </p>
+                    <h1 class="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-extrabold leading-tight mb-4 md:mb-6">
+                        Fast, Safe & Reliable Appliance Repair from <span class="text-[#00b4d8]">Mira Road to Bandra</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-200 mb-6 md:mb-8 max-w-xl">
+                        Skill India Certified experts at your doorstep today. We specialize in gas repairs and home appliances with 27 years of family trust.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="tel:7400105187" class="bg-[#00b4d8] hover:bg-[#0096c7] text-white text-center px-8 py-4 rounded-full font-bold text-lg transition glow-cyan transform hover:scale-105 shadow-2xl">
+                            📞 Call Now for Same-Day Service
+                        </a>
+                        <a href="services.html" class="bg-white/10 hover:bg-white/20 backdrop-blur text-white text-center px-8 py-4 rounded-full font-semibold text-lg transition border-2 border-white/30">
+                            View Services
+                        </a>
+                    </div>
+                    <div class="mt-8 flex items-center gap-6 text-sm md:text-base">
+                        <div class="flex items-center gap-2">
+                            <span class="text-[#00b4d8]">✓</span>
+                            <span>Same-Day Service</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[#00b4d8]">✓</span>
+                            <span>Skill India Certified</span>
+                        </div>
+                    </div>
+
+                    <!-- Services Overview with Character Illustrations (Mobile Only) -->
+                    <div class="mt-8 pt-8 border-t border-white/20 md:hidden">
+                        <p class="text-sm text-[#90e0ef] font-semibold mb-4 text-center">Our Expert Services</p>
+                        <div class="hero-services-showcase">
+                            <!-- Gas Stove Repair -->
+                            <a href="services.html#gas-repair" class="hero-service-item group" title="Gas Stove Repair">
+                                <div class="character-illustration group-hover:scale-110 transition">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                                    </svg>
+                                </div>
+                                <div class="hero-service-label">Gas Repair</div>
+                            </a>
+
+                            <!-- AC Service -->
+                            <a href="services.html#ac-service" class="hero-service-item group" title="AC Service">
+                                <div class="character-illustration group-hover:scale-110 transition">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10V8a2 2 0 00-4 0v2"/>
+                                    </svg>
+                                </div>
+                                <div class="hero-service-label">AC Service</div>
+                            </a>
+
+                            <!-- Chimney Service -->
+                            <a href="services.html#chimney-service" class="hero-service-item group" title="Chimney Service">
+                                <div class="character-illustration group-hover:scale-110 transition">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8a3 3 0 100-6 3 3 0 000 6z"/>
+                                    </svg>
+                                </div>
+                                <div class="hero-service-label">Chimney</div>
+                            </a>
+
+                            <!-- Fridge Repair -->
+                            <a href="services.html#fridge-repair" class="hero-service-item group" title="Fridge Repair">
+                                <div class="character-illustration group-hover:scale-110 transition">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10v8m8-8v8"/>
+                                    </svg>
+                                </div>
+                                <div class="hero-service-label">Fridge</div>
+                            </a>
+
+                            <!-- Washing Machine -->
+                            <a href="services.html#washing-machine" class="hero-service-item group" title="Washing Machine Service">
+                                <div class="character-illustration group-hover:scale-110 transition">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                                        <circle cx="12" cy="13" r="3" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                                <div class="hero-service-label">Washing Machine</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Expert Technicians Character + Services (Desktop) -->
+                <div class="animate-fade-in-up-delayed flex flex-col justify-center items-center">
+                    <div class="character-scene w-full max-w-md mx-auto">
+                        <div class="character-main character-action">
+                            <!-- Main Character Illustration - Technician at Work -->
+                            <div class="text-center">
+                                <!-- Technician Character SVG -->
+                                <svg class="w-40 h-40 md:w-48 md:h-48 mx-auto mb-6" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Background Circle -->
+                                    <circle cx="100" cy="100" r="90" fill="rgba(0, 180, 216, 0.1)" stroke="rgba(0, 180, 216, 0.3)" stroke-width="2"/>
+                                    
+                                    <!-- Technician Body -->
+                                    <circle cx="100" cy="60" r="25" fill="#00b4d8"/>
+                                    
+                                    <!-- Head -->
+                                    <circle cx="100" cy="55" r="20" fill="#fbbf24"/>
+                                    
+                                    <!-- Hair -->
+                                    <path d="M80 50 Q100 35 120 50" stroke="#1a365d" stroke-width="8" stroke-linecap="round" fill="none"/>
+                                    
+                                    <!-- Body/Uniform -->
+                                    <path d="M70 85 L130 85 L140 140 L60 140 Z" fill="#1a365d"/>
+                                    
+                                    <!-- Arms holding tools -->
+                                    <path d="M70 90 L50 110" stroke="#fbbf24" stroke-width="12" stroke-linecap="round"/>
+                                    <path d="M130 90 L150 110" stroke="#fbbf24" stroke-width="12" stroke-linecap="round"/>
+                                    
+                                    <!-- Wrench in hand -->
+                                    <path d="M145 105 L165 85" stroke="#94a3b8" stroke-width="8" stroke-linecap="round"/>
+                                    <circle cx="170" cy="80" r="8" stroke="#94a3b8" stroke-width="6" fill="none"/>
+                                    
+                                    <!-- Gas flame effect (representing gas repair) -->
+                                    <path d="M100 140 Q85 160 100 180 Q115 160 100 140" fill="#00b4d8" opacity="0.8"/>
+                                    <path d="M100 145 Q90 160 100 175 Q110 160 100 145" fill="#90e0ef"/>
+                                    
+                                    <!-- Sparkles around -->
+                                    <circle cx="50" cy="50" r="4" fill="#00b4d8" class="animate-pulse"/>
+                                    <circle cx="150" cy="50" r="4" fill="#00b4d8" class="animate-pulse" style="animation-delay: 0.5s"/>
+                                    <circle cx="40" cy="100" r="3" fill="#00b4d8" class="animate-pulse" style="animation-delay: 1s"/>
+                                    <circle cx="160" cy="100" r="3" fill="#00b4d8" class="animate-pulse" style="animation-delay: 1.5s"/>
+                                </svg>
+                                
+                                <div class="text-white mb-6">
+                                    <p class="text-xl md:text-2xl font-bold mb-2">Expert Technicians</p>
+                                    <p class="text-[#90e0ef] text-sm md:text-base">At Your Doorstep Today</p>
+                                </div>
+                                
+                                <!-- Floating badges -->
+                                <div class="absolute -top-4 -right-4 bg-[#00b4d8] text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg animate-bounce">
+                                    ✓ Certified
+                                </div>
+                                <div class="absolute -bottom-4 -left-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg animate-pulse">
+                                    ⚡ Same Day
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Services Overview (Desktop Only) -->
+                    <div class="hidden md:block mt-6 pt-6 border-t border-white/20 w-full">
+                        <p class="text-sm text-[#90e0ef] font-semibold mb-4 text-center">Our Expert Services</p>
+                        <div class="hero-services-showcase">
+                            <!-- Gas Stove Repair -->
+                            <a href="services.html#gas-repair" class="hero-service-item group" title="Gas Stove Repair">
+                                <div class="character-illustration group-hover:scale-110 transition">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                                    </svg>
+                                </div>
+                                <div class="hero-service-label">Gas Repair</div>
+                            </a>
+
+                            <!-- AC Service -->
+                            <a href="services.html#ac-service" class="hero-service-item group" title="AC Service">
+                                <div class="character-illustration group-hover:scale-110 transition">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10V8a2 2 0 00-4 0v2"/>
+                                    </svg>
+                                </div>
+                                <div class="hero-service-label">AC Service</div>
+                            </a>
+
+                            <!-- Chimney Service -->
+                            <a href="services.html#chimney-service" class="hero-service-item group" title="Chimney Service">
+                                <div class="character-illustration group-hover:scale-110 transition">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8a3 3 0 100-6 3 3 0 000 6z"/>
+                                    </svg>
+                                </div>
+                                <div class="hero-service-label">Chimney</div>
+                            </a>
+
+                            <!-- Fridge Repair -->
+                            <a href="services.html#fridge-repair" class="hero-service-item group" title="Fridge Repair">
+                                <div class="character-illustration group-hover:scale-110 transition">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10v8m8-8v8"/>
+                                    </svg>
+                                </div>
+                                <div class="hero-service-label">Fridge</div>
+                            </a>
+
+                            <!-- Washing Machine -->
+                            <a href="services.html#washing-machine" class="hero-service-item group" title="Washing Machine Service">
+                                <div class="character-illustration group-hover:scale-110 transition">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                                        <circle cx="12" cy="13" r="3" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                                <div class="hero-service-label">Washing Machine</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Immediate Trust Block -->
+    <section class="bg-white py-8 md:py-12 border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6 md:gap-8">
+                <div class="text-center scroll-reveal">
+                    <div class="text-4xl md:text-5xl font-extrabold text-[#00b4d8] mb-2">27+</div>
+                    <div class="text-gray-600 font-medium text-sm md:text-base">Years of Legacy</div>
+                    <div class="text-gray-500 text-xs md:text-sm mt-1">Family Business Since 1999</div>
+                </div>
+                <div class="text-center scroll-reveal" style="transition-delay: 0.1s">
+                    <div class="text-4xl md:text-5xl font-extrabold text-[#00b4d8] mb-2">Skill India</div>
+                    <div class="text-gray-600 font-medium text-sm md:text-base">Government Certified</div>
+                    <div class="text-gray-500 text-xs md:text-sm mt-1">Trained Professionals</div>
+                </div>
+                <div class="text-center scroll-reveal md:col-span-1" style="transition-delay: 0.2s">
+                    <div class="text-4xl md:text-5xl font-extrabold text-[#00b4d8] mb-2">7 Days</div>
+                    <div class="text-gray-600 font-medium text-sm md:text-base">Open Every Day</div>
+                    <div class="text-gray-500 text-xs md:text-sm mt-1">7:00 AM - 10:00 PM</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Area -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20">
+        <!-- Bento Grid Services -->
+        <section class="mb-20 md:mb-28">
+            <div class="text-center mb-12 scroll-reveal">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1a365d] mb-4">
+                    Our <span class="text-gradient">Services</span>
+                </h2>
+                <p class="text-gray-600 text-lg md:text-xl max-w-2xl mx-auto">
+                    Expert repair and service for all your home appliances
+                </p>
+            </div>
+            
+            <div class="bento-grid">
+                <!-- Gas Repair - Featured (Double Width) -->
+                <div class="bento-wide service-card bg-gradient-to-br from-[#1a365d] to-[#2d5a87] text-white p-8 md:p-10 rounded-3xl scroll-reveal glow-cyan cursor-pointer">
+                    <div class="flex items-start justify-between mb-6">
+                        <div class="bg-[#00b4d8]/20 p-4 rounded-2xl">
+                            <svg class="w-10 h-10 text-[#00b4d8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
+                            </svg>
+                        </div>
+                        <span class="bg-[#00b4d8] text-white px-4 py-1.5 rounded-full text-sm font-semibold">Most Popular</span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-bold mb-3">Gas Stove Repair & Service</h3>
+                    <p class="text-gray-200 mb-6">Expert repair for all gas stove brands. Immediate service for gas leaks, ignition issues, and regular maintenance.</p>
+                    <ul class="space-y-2 mb-6 text-gray-100">
+                        <li class="flex items-center gap-2">
+                            <span class="text-[#00b4d8]">✓</span>
+                            <span>Gas Leak Detection & Fix</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-[#00b4d8]">✓</span>
+                            <span>Ignition System Repair</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-[#00b4d8]">✓</span>
+                            <span>Burner Cleaning & Replacement</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-[#00b4d8]">✓</span>
+                            <span>Safety Valve Installation</span>
+                        </li>
+                    </ul>
+                    <a href="tel:7400105187" class="inline-block bg-[#00b4d8] hover:bg-[#0096c7] text-white px-6 py-3 rounded-full font-semibold transition">
+                        Book Gas Repair →
+                    </a>
+                </div>
+                
+                <!-- AC Service -->
+                <div class="service-card bg-white p-8 rounded-3xl border-2 border-gray-100 scroll-reveal cursor-pointer hover:border-[#00b4d8]/50">
+                    <div class="bg-[#00b4d8]/10 p-4 rounded-2xl w-fit mb-6">
+                        <svg class="w-10 h-10 text-[#00b4d8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl md:text-2xl font-bold text-[#1a365d] mb-3">AC Service & Repair</h3>
+                    <p class="text-gray-600 mb-4">Complete AC servicing, gas refilling, and repair for split and window ACs.</p>
+                    <a href="tel:7400105187" class="text-[#00b4d8] font-semibold hover:underline">
+                        Book AC Service →
+                    </a>
+                </div>
+                
+                <!-- Chimney Service -->
+                <div class="service-card bg-white p-8 rounded-3xl border-2 border-gray-100 scroll-reveal cursor-pointer hover:border-[#00b4d8]/50">
+                    <div class="bg-[#00b4d8]/10 p-4 rounded-2xl w-fit mb-6">
+                        <svg class="w-10 h-10 text-[#00b4d8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl md:text-2xl font-bold text-[#1a365d] mb-3">Chimney Service</h3>
+                    <p class="text-gray-600 mb-4">Deep cleaning, motor repair, and filter replacement for kitchen chimneys.</p>
+                    <a href="tel:7400105187" class="text-[#00b4d8] font-semibold hover:underline">
+                        Book Chimney Service →
+                    </a>
+                </div>
+                
+                <!-- Fridge Service -->
+                <div class="service-card bg-white p-8 rounded-3xl border-2 border-gray-100 scroll-reveal cursor-pointer hover:border-[#00b4d8]/50">
+                    <div class="bg-[#00b4d8]/10 p-4 rounded-2xl w-fit mb-6">
+                        <svg class="w-10 h-10 text-[#00b4d8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl md:text-2xl font-bold text-[#1a365d] mb-3">Fridge Repair</h3>
+                    <p class="text-gray-600 mb-4">Cooling issues, gas charging, compressor repair for all refrigerator brands.</p>
+                    <a href="tel:7400105187" class="text-[#00b4d8] font-semibold hover:underline">
+                        Book Fridge Repair →
+                    </a>
+                </div>
+                
+                <!-- Washing Machine Service -->
+                <div class="service-card bg-white p-8 rounded-3xl border-2 border-gray-100 scroll-reveal cursor-pointer hover:border-[#00b4d8]/50">
+                    <div class="bg-[#00b4d8]/10 p-4 rounded-2xl w-fit mb-6">
+                        <svg class="w-10 h-10 text-[#00b4d8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl md:text-2xl font-bold text-[#1a365d] mb-3">Washing Machine Service</h3>
+                    <p class="text-gray-600 mb-4">Repair for front load, top load, and semi-automatic washing machines.</p>
+                    <a href="tel:7400105187" class="text-[#00b4d8] font-semibold hover:underline">
+                        Book Washing Machine Service →
+                    </a>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="services.html" class="inline-block gradient-primary text-white px-10 py-4 rounded-full font-semibold text-lg hover:opacity-90 transition glow-cyan">
+                    View All Services
+                </a>
+            </div>
+        </section>
+
+        <!-- Origin Story Module -->
+        <section class="mb-20 md:mb-28 scroll-reveal">
+            <div class="bg-gradient-to-br from-gray-50 to-blue-50 rounded-3xl p-8 md:p-12 lg:p-16">
+                <div class="grid md:grid-cols-2 gap-10 items-center">
+                    <div>
+                        <p class="text-[#00b4d8] font-semibold text-sm mb-3 tracking-wide uppercase">Our Story</p>
+                        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1a365d] mb-6">
+                            Carrying Forward a <span class="text-gradient">Family Legacy</span>
+                        </h2>
+                        <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                            For over 27 years, my father has been serving Mumbai with honest, reliable appliance repair. For the last 7 years, I've had the privilege of continuing this tradition.
+                        </p>
+                        <p class="text-gray-700 text-lg mb-8 leading-relaxed">
+                            At Quick Repair Wala, we don't just fix appliances—we build relationships. Every home we visit is treated like our own, and every customer becomes part of our extended family.
+                        </p>
+                        <div class="flex items-center gap-4 mb-8">
+                            <div class="bg-[#1a365d] text-white px-6 py-3 rounded-full font-semibold">
+                                Mohammadmaaz Chouhan
+                            </div>
+                            <div class="text-gray-600">
+                                <div class="font-semibold">Owner & Founder</div>
+                                <div class="text-sm">7 Years Experience</div>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="bg-white px-4 py-2 rounded-full text-gray-700 font-medium shadow-sm">✓ Skill India Certified</span>
+                            <span class="bg-white px-4 py-2 rounded-full text-gray-700 font-medium shadow-sm">✓ 27 Years Legacy</span>
+                            <span class="bg-white px-4 py-2 rounded-full text-gray-700 font-medium shadow-sm">✓ 5000+ Happy Customers</span>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <div class="bg-gradient-to-br from-[#1a365d] to-[#00b4d8] rounded-3xl p-8 text-white text-center">
+                            <div class="text-6xl md:text-7xl font-extrabold mb-4">27+</div>
+                            <div class="text-xl md:text-2xl font-semibold mb-2">Years of Trust</div>
+                            <div class="text-gray-200">Serving Mumbai from Mira Road to Bandra</div>
+                            <div class="mt-8 pt-8 border-t border-white/20">
+                                <div class="text-4xl md:text-5xl font-bold text-[#00b4d8] mb-2">7 Days</div>
+                                <div class="text-gray-200">Open Every Week</div>
+                                <div class="text-sm mt-1">7:00 AM - 10:00 PM</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section with JSON-LD Schema -->
+        <section class="mb-20 md:mb-28">
+            <div class="text-center mb-12 scroll-reveal">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1a365d] mb-4">
+                    Frequently Asked <span class="text-gradient">Questions</span>
+                </h2>
+                <p class="text-gray-600 text-lg md:text-xl max-w-2xl mx-auto">
+                    Got questions? We've got answers!
+                </p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden scroll-reveal">
+                    <button class="faq-toggle w-full px-6 md:px-8 py-5 md:py-6 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                        <span class="font-semibold text-lg md:text-xl text-[#1a365d]">Will you come today for repair?</span>
+                        <svg class="w-6 h-6 text-[#00b4d8] transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 md:px-8 pb-6">
+                        <p class="text-gray-700 text-lg">Yes! We offer same-day service for most repairs. Call us before 2 PM and we'll reach your location today. We cover all areas from Mira Road to Bandra.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 2 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden scroll-reveal">
+                    <button class="faq-toggle w-full px-6 md:px-8 py-5 md:py-6 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                        <span class="font-semibold text-lg md:text-xl text-[#1a365d]">Is it safe to get gas stove repair at home?</span>
+                        <svg class="w-6 h-6 text-[#00b4d8] transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 md:px-8 pb-6">
+                        <p class="text-gray-700 text-lg">Absolutely! Our technicians are Skill India certified and follow strict safety protocols. We use professional-grade equipment and provide safety guarantees on all gas-related repairs.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 3 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden scroll-reveal">
+                    <button class="faq-toggle w-full px-6 md:px-8 py-5 md:py-6 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                        <span class="font-semibold text-lg md:text-xl text-[#1a365d]">What are your service charges?</span>
+                        <svg class="w-6 h-6 text-[#00b4d8] transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 md:px-8 pb-6">
+                        <p class="text-gray-700 text-lg">Our service charges are transparent and affordable. Visit charges start at just ₹299 (adjustable against repair). We provide free estimates before starting any work. No hidden charges!</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden scroll-reveal">
+                    <button class="faq-toggle w-full px-6 md:px-8 py-5 md:py-6 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                        <span class="font-semibold text-lg md:text-xl text-[#1a365d]">Which areas do you serve?</span>
+                        <svg class="w-6 h-6 text-[#00b4d8] transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 md:px-8 pb-6">
+                        <p class="text-gray-700 text-lg">We serve all areas from Mira Road to Bandra in Mumbai. This includes Bhayander, Dahisar, Borivali, Kandivali, Malad, Goregaon, Jogeshwari, Andheri, Vile Parle, Santacruz, and Bandra.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 5 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden scroll-reveal">
+                    <button class="faq-toggle w-full px-6 md:px-8 py-5 md:py-6 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                        <span class="font-semibold text-lg md:text-xl text-[#1a365d]">Do you provide warranty on repairs?</span>
+                        <svg class="w-6 h-6 text-[#00b4d8] transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 md:px-8 pb-6">
+                        <p class="text-gray-700 text-lg">Yes! We provide warranty on all our repairs. Service warranty ranges from 30-90 days depending on the type of repair. Parts replacement comes with manufacturer warranty.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <p class="text-gray-600 mb-4">Still have questions?</p>
+                <a href="tel:7400105187" class="inline-block gradient-primary text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition glow-cyan">
+                    📞 Call Us Directly
+                </a>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="scroll-reveal">
+            <div class="gradient-primary rounded-3xl p-8 md:p-12 lg:p-16 text-center text-white relative overflow-hidden">
+                <div class="absolute inset-0 opacity-10">
+                    <div class="absolute top-10 right-10 w-40 h-40 bg-[#00b4d8] rounded-full blur-3xl"></div>
+                    <div class="absolute bottom-10 left-10 w-32 h-32 bg-[#00b4d8] rounded-full blur-3xl"></div>
+                </div>
+                <div class="relative z-10">
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
+                        Need Emergency Repair?
+                    </h2>
+                    <p class="text-xl md:text-2xl text-gray-200 mb-8 max-w-2xl mx-auto">
+                        We're available 7 days a week, from 7 AM to 10 PM. Same-day service guaranteed!
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="tel:7400105187" class="bg-[#00b4d8] hover:bg-[#0096c7] text-white px-10 py-5 rounded-full font-bold text-xl transition glow-cyan transform hover:scale-105">
+                            📞 Call 7400105187
+                        </a>
+                        <a href="https://wa.me/917400105187" target="_blank" class="bg-green-500 hover:bg-green-600 text-white px-10 py-5 rounded-full font-bold text-xl transition glow-cyan transform hover:scale-105">
+                             WhatsApp Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#1a365d] text-white mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+            <div class="grid md:grid-cols-4 gap-8 md:gap-12">
+                <div class="md:col-span-2">
+                    <img src="logo.png" alt="Quick Repair Wala Logo" class="h-16 md:h-20 w-auto mb-6 bg-white rounded-lg p-3">
+                    <p class="text-gray-300 text-lg mb-6 max-w-md">
+                        Mumbai's trusted appliance repair experts. 27 years of family legacy, Skill India certified, serving from Mira Road to Bandra.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="https://www.instagram.com/mohammadmaaz_chouhan" target="_blank" class="bg-[#00b4d8] hover:bg-[#0096c7] p-3 rounded-full transition">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6 text-[#00b4d8]">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-300 hover:text-[#00b4d8] transition">Home</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-[#00b4d8] transition">Services</a></li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-[#00b4d8] transition">About Us</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-[#00b4d8] transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6 text-[#00b4d8]">Contact Info</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="text-[#00b4d8] mt-1">📍</span>
+                            <span class="text-gray-300">Mumbai (Mira Road to Bandra)</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-[#00b4d8]">📞</span>
+                            <a href="tel:7400105187" class="text-gray-300 hover:text-[#00b4d8] transition">7400105187</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-[#00b4d8]">✉️</span>
+                            <a href="mailto:mohammadmaazchouhan9@gmail.com" class="text-gray-300 hover:text-[#00b4d8] transition">mohammadmaazchouhan9@gmail.com</a>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-[#00b4d8] mt-1">🕐</span>
+                            <span class="text-gray-300">Mon-Sun: 7:00 AM - 10:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 Quick Repair Wala. All rights reserved.</p>
+                <p class="mt-2 text-sm">27 Years of Trust | Skill India Certified | Serving Mumbai</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/917400105187" target="_blank" class="whatsapp-float bg-green-500 hover:bg-green-600 text-white p-4 md:p-5 rounded-full shadow-2xl transition glow-cyan" aria-label="Chat on WhatsApp">
+        <svg class="w-7 h-7 md:w-8 md:h-8" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // FAQ Toggle
+        document.querySelectorAll('.faq-toggle').forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('svg');
+                
+                content.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+            });
+        });
+        
+        // Scroll Reveal Animation
+        const scrollReveal = () => {
+            const elements = document.querySelectorAll('.scroll-reveal');
+            elements.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                const windowHeight = window.innerHeight;
+                
+                if (rect.top < windowHeight * 0.85) {
+                    el.classList.add('visible');
+                }
+            });
+        };
+        
+        window.addEventListener('scroll', scrollReveal);
+        window.addEventListener('load', scrollReveal);
+    </script>
+</body>
+</html>

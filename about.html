@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet Mohammadmaaz Chouhan, owner of Quick Repair Wala. 27 years of family legacy in appliance repair. Skill India certified serving Mumbai from Mira Road to Bandra.">
+    <meta name="keywords" content="Quick Repair Wala about, Mohammadmaaz Chouhan, Gas repair Mumbai, Appliance repair experts, Skill India certified technician">
+    <meta name="author" content="Quick Repair Wala">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="About Us | Quick Repair Wala - 27 Years of Family Trust">
+    <meta property="og:description" content="Carrying forward my father's 20-year legacy for the last 7 years. Skill India certified experts treating your appliances like our own.">
+    <meta property="og:image" content="logo.png">
+    
+    <title>About Us | Quick Repair Wala - 27 Years of Family Trust Mumbai</title>
+    
+    <!-- Tailwind CSS 4.0 CDN -->
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <style>
+        :root {
+            --navy-blue: #1a365d;
+            --bright-cyan: #00b4d8;
+            --cyan-light: #90e0ef;
+        }
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-primary {
+            background: linear-gradient(135deg, var(--navy-blue) 0%, #2d5a87 100%);
+        }
+        
+        .text-gradient {
+            background: linear-gradient(135deg, var(--navy-blue) 0%, var(--bright-cyan) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .glow-cyan {
+            box-shadow: 0 0 20px rgba(0, 180, 216, 0.3);
+        }
+        
+        .glow-cyan:hover {
+            box-shadow: 0 0 30px rgba(0, 180, 216, 0.5);
+        }
+        
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease-out;
+        }
+        
+        .scroll-reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .whatsapp-float {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 1000;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--bright-cyan);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .timeline-item {
+            position: relative;
+            padding-left: 3rem;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 2px;
+            height: 100%;
+            background: var(--bright-cyan);
+        }
+        
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            left: -6px;
+            top: 0;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: var(--bright-cyan);
+            box-shadow: 0 0 10px rgba(0, 180, 216, 0.5);
+        }
+    </style>
+    
+    <!-- JSON-LD About Page Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "name": "About Quick Repair Wala",
+        "description": "Quick Repair Wala is a family-owned appliance repair business serving Mumbai for 27 years. Currently managed by Mohammadmaaz Chouhan for the last 7 years.",
+        "mainEntity": {
+            "@type": "LocalBusiness",
+            "name": "Quick Repair Wala",
+            "founder": {
+                "@type": "Person",
+                "name": "Mohammadmaaz Chouhan"
+            },
+            "foundingDate": "1999",
+            "description": "Family-owned appliance repair business with 27 years of experience serving Mumbai from Mira Road to Bandra",
+            "telephone": "+91-7400105187",
+            "email": "mohammadmaazchouhan9@gmail.com",
+            "areaServed": {
+                "@type": "GeoCircle",
+                "geoMidpoint": {
+                    "@type": "GeoCoordinates",
+                    "latitude": "19.0760",
+                    "longitude": "72.8777"
+                },
+                "geoRadius": "50000"
+            },
+            "hasCredential": {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "certification",
+                "recognizedBy": "Skill India"
+            }
+        }
+    }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 md:h-20">
+                <div class="flex items-center space-x-3">
+                    <img src="logo.png" alt="Quick Repair Wala Logo" class="h-10 md:h-12 w-auto">
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-gray-700 hover:text-[#00b4d8] font-medium transition">Home</a>
+                    <a href="services.html" class="nav-link text-gray-700 hover:text-[#00b4d8] font-medium transition">Services</a>
+                    <a href="about.html" class="nav-link text-gray-700 hover:text-[#00b4d8] font-medium transition">About</a>
+                    <a href="contact.html" class="nav-link text-gray-700 hover:text-[#00b4d8] font-medium transition">Contact</a>
+                    <a href="tel:7400105187" class="gradient-primary text-white px-6 py-2.5 rounded-full font-semibold hover:opacity-90 transition glow-cyan">
+                         Call Now
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden text-gray-700 hover:text-[#00b4d8]">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-4 space-y-3">
+                <a href="index.html" class="block text-gray-700 hover:text-[#00b4d8] font-medium">Home</a>
+                <a href="services.html" class="block text-gray-700 hover:text-[#00b4d8] font-medium">Services</a>
+                <a href="about.html" class="block text-gray-700 hover:text-[#00b4d8] font-medium">About</a>
+                <a href="contact.html" class="block text-gray-700 hover:text-[#00b4d8] font-medium">Contact</a>
+                <a href="tel:7400105187" class="block gradient-primary text-white text-center px-6 py-3 rounded-full font-semibold">
+                    📞 Call Now
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="gradient-primary text-white py-16 md:py-24 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 left-10 w-32 h-32 bg-[#00b4d8] rounded-full blur-3xl"></div>
+            <div class="absolute bottom-20 right-10 w-40 h-40 bg-[#00b4d8] rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6 animate-fade-in-up">
+                About <span class="text-[#00b4d8]">Quick Repair Wala</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-200 max-w-3xl mx-auto">
+                27 Years of Family Trust, Carrying Forward a Legacy of Excellence
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20">
+        <!-- Founder Story -->
+        <section class="mb-20 md:mb-28 scroll-reveal">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-[#00b4d8] font-semibold text-sm mb-3 tracking-wide uppercase">Our Founder</p>
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1a365d] mb-6">
+                        Meet <span class="text-gradient">Mohammadmaaz Chouhan</span>
+                    </h2>
+                    <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                        Assalamualaikum! I'm Mohammadmaaz Chouhan, the owner of Quick Repair Wala. For the past 7 years, I've had the privilege of serving Mumbai's households with honest, reliable appliance repair services.
+                    </p>
+                    <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                        But this journey didn't start with me. It started 27 years ago with my father, who built this business from the ground up with a simple promise: <strong class="text-[#1a365d]">"Treat every customer's home like your own, and every repair like it's for your family."</strong>
+                    </p>
+                    <p class="text-gray-700 text-lg mb-8 leading-relaxed">
+                        When I took over the business 7 years ago, I made a commitment to honor that promise while bringing modern techniques and certifications to serve you better. Today, I'm proud to say that we've maintained the same family values while becoming one of Mumbai's most trusted appliance repair services.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4 mb-8">
+                        <div class="bg-[#1a365d] text-white px-6 py-3 rounded-full font-semibold">
+                            Mohammadmaaz Chouhan
+                        </div>
+                        <div class="bg-[#00b4d8] text-white px-6 py-3 rounded-full font-semibold">
+                            Owner & Founder
+                        </div>
+                        <div class="bg-gray-200 text-gray-700 px-6 py-3 rounded-full font-semibold">
+                            7 Years Experience
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-gray-50 to-blue-50 rounded-2xl p-6 border-2 border-[#00b4d8]/20">
+                        <p class="text-gray-700 text-lg italic">
+                            "We don't just fix appliances—we build relationships. Every home we visit is treated like our own, and every customer becomes part of our extended family."
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="gradient-primary rounded-3xl p-8 md:p-12 text-white text-center relative overflow-hidden">
+                        <div class="absolute inset-0 opacity-10">
+                            <div class="absolute top-10 right-10 w-32 h-32 bg-[#00b4d8] rounded-full blur-2xl"></div>
+                            <div class="absolute bottom-10 left-10 w-40 h-40 bg-[#00b4d8] rounded-full blur-2xl"></div>
+                        </div>
+                        <div class="relative z-10">
+                            <div class="bg-[#00b4d8]/20 w-32 h-32 rounded-full flex items-center justify-center mx-auto mb-6">
+                                <svg class="w-16 h-16 text-[#00b4d8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl md:text-3xl font-bold mb-4">Skill India Certified</h3>
+                            <p class="text-gray-200 mb-6">Government-recognized certification for professional excellence</p>
+                            <div class="bg-white/10 backdrop-blur rounded-xl p-6">
+                                <div class="text-4xl md:text-5xl font-extrabold text-[#00b4d8] mb-2">7+</div>
+                                <div class="text-gray-200">Years of Dedicated Service</div>
+                                <div class="text-sm mt-2 text-gray-300">Under My Leadership</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Journey Timeline -->
+        <section class="mb-20 md:mb-28 scroll-reveal">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1a365d] mb-4">
+                    Our <span class="text-gradient">Journey</span>
+                </h2>
+                <p class="text-gray-600 text-lg md:text-xl max-w-2xl mx-auto">
+                    From a small family business to Mumbai's trusted appliance experts
+                </p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto space-y-8">
+                <div class="timeline-item bg-white p-6 md:p-8 rounded-2xl shadow-lg">
+                    <div class="text-[#00b4d8] font-bold text-lg mb-2">1999</div>
+                    <h3 class="text-xl md:text-2xl font-bold text-[#1a365d] mb-3">The Beginning</h3>
+                    <p class="text-gray-700 text-lg">My father started this business with a simple vision: provide honest, reliable appliance repair services to Mumbai families. What began as a small repair shop quickly grew through word-of-mouth trust.</p>
+                </div>
+                
+                <div class="timeline-item bg-white p-6 md:p-8 rounded-2xl shadow-lg">
+                    <div class="text-[#00b4d8] font-bold text-lg mb-2">2019</div>
+                    <h3 class="text-xl md:text-2xl font-bold text-[#1a365d] mb-3">A New Chapter</h3>
+                    <p class="text-gray-700 text-lg">I took over the business with a mission to honor my father's legacy while modernizing our services. I pursued Skill India certification to bring professional excellence to our family tradition.</p>
+                </div>
+                
+                <div class="timeline-item bg-white p-6 md:p-8 rounded-2xl shadow-lg">
+                    <div class="text-[#00b4d8] font-bold text-lg mb-2">2020-2023</div>
+                    <h3 class="text-xl md:text-2xl font-bold text-[#1a365d] mb-3">Expansion & Growth</h3>
+                    <p class="text-gray-700 text-lg">We expanded our service area from Mira Road to Bandra, added new services including AC, chimney, fridge, and washing machine repair, and built a team of certified technicians.</p>
+                </div>
+                
+                <div class="timeline-item bg-white p-6 md:p-8 rounded-2xl shadow-lg">
+                    <div class="text-[#00b4d8] font-bold text-lg mb-2">2026</div>
+                    <h3 class="text-xl md:text-2xl font-bold text-[#1a365d] mb-3">Today & Beyond</h3>
+                    <p class="text-gray-700 text-lg">With 27 years of legacy behind us, we continue to serve thousands of happy customers with the same family values. Our commitment remains unchanged: treating your home like our own.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Values -->
+        <section class="mb-20 md:mb-28 scroll-reveal">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1a365d] mb-4">
+                    Our <span class="text-gradient">Core Values</span>
+                </h2>
+                <p class="text-gray-600 text-lg md:text-xl max-w-2xl mx-auto">
+                    The principles that guide everything we do
+                </p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+                <div class="bg-white p-6 md:p-8 rounded-2xl shadow-lg text-center service-card">
+                    <div class="bg-[#00b4d8]/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-[#00b4d8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#1a365d] mb-2">Family First</h3>
+                    <p class="text-gray-600">We treat every customer like family, with honesty and care</p>
+                </div>
+                
+                <div class="bg-white p-6 md:p-8 rounded-2xl shadow-lg text-center service-card">
+                    <div class="bg-[#00b4d8]/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-[#00b4d8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#1a365d] mb-2">Safety First</h3>
+                    <p class="text-gray-600">Especially with gas repairs, we never compromise on safety</p>
+                </div>
+                
+                <div class="bg-white p-6 md:p-8 rounded-2xl shadow-lg text-center service-card">
+                    <div class="bg-[#00b4d8]/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-[#00b4d8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#1a365d] mb-2">Certified Excellence</h3>
+                    <p class="text-gray-600">Skill India certified technicians with ongoing training</p>
+                </div>
+                
+                <div class="bg-white p-6 md:p-8 rounded-2xl shadow-lg text-center service-card">
+                    <div class="bg-[#00b4d8]/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-[#00b4d8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .89-3 2s1.343 2 3 2 3 .89 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#1a365d] mb-2">Transparent Pricing</h3>
+                    <p class="text-gray-600">No hidden charges, honest quotes before any work begins</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="mb-20 md:mb-28 scroll-reveal">
+            <div class="gradient-primary rounded-3xl p-8 md:p-12 lg:p-16 text-white relative overflow-hidden">
+                <div class="absolute inset-0 opacity-10">
+                    <div class="absolute top-10 right-10 w-40 h-40 bg-[#00b4d8] rounded-full blur-3xl"></div>
+                    <div class="absolute bottom-10 left-10 w-32 h-32 bg-[#00b4d8] rounded-full blur-3xl"></div>
+                </div>
+                <div class="relative z-10">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
+                            Our Impact in <span class="text-[#00b4d8]">Numbers</span>
+                        </h2>
+                        <p class="text-xl text-gray-200 max-w-2xl mx-auto">
+                            27 years of building trust, one repair at a time
+                        </p>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+                        <div class="text-center">
+                            <div class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#00b4d8] mb-2">27+</div>
+                            <div class="text-gray-200 text-sm md:text-base">Years of Legacy</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#00b4d8] mb-2">5000+</div>
+                            <div class="text-gray-200 text-sm md:text-base">Happy Customers</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#00b4d8] mb-2">7</div>
+                            <div class="text-gray-200 text-sm md:text-base">Years Under My Leadership</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#00b4d8] mb-2">100%</div>
+                            <div class="text-gray-200 text-sm md:text-base">Safety Record</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Areas -->
+        <section class="mb-20 md:mb-28 scroll-reveal">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1a365d] mb-4">
+                    Areas We <span class="text-gradient">Serve</span>
+                </h2>
+                <p class="text-gray-600 text-lg md:text-xl max-w-2xl mx-auto">
+                    Covering all localities from Mira Road to Bandra
+                </p>
+            </div>
+            
+            <div class="bg-white rounded-3xl p-8 md:p-12 shadow-xl border-2 border-gray-100">
+                <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
+                        <span class="text-[#00b4d8]">📍</span>
+                        <span class="text-gray-700 font-medium">Mira Road</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
+                        <span class="text-[#00b4d8]">📍</span>
+                        <span class="text-gray-700 font-medium">Bhayander</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
+                        <span class="text-[#00b4d8]">📍</span>
+                        <span class="text-gray-700 font-medium">Dahisar</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
+                        <span class="text-[#00b4d8]">📍</span>
+                        <span class="text-gray-700 font-medium">Borivali</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
+                        <span class="text-[#00b4d8]">📍</span>
+                        <span class="text-gray-700 font-medium">Kandivali</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
+                        <span class="text-[#00b4d8]">📍</span>
+                        <span class="text-gray-700 font-medium">Malad</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
+                        <span class="text-[#00b4d8]">📍</span>
+                        <span class="text-gray-700 font-medium">Goregaon</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
+                        <span class="text-[#00b4d8]">📍</span>
+                        <span class="text-gray-700 font-medium">Jogeshwari</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
+                        <span class="text-[#00b4d8]">📍</span>
+                        <span class="text-gray-700 font-medium">Andheri</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
+                        <span class="text-[#00b4d8]">📍</span>
+                        <span class="text-gray-700 font-medium">Vile Parle</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
+                        <span class="text-[#00b4d8]">📍</span>
+                        <span class="text-gray-700 font-medium">Santacruz</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
+                        <span class="text-[#00b4d8]">📍</span>
+                        <span class="text-gray-700 font-medium">Bandra</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="scroll-reveal">
+            <div class="gradient-primary rounded-3xl p-8 md:p-12 lg:p-16 text-center text-white relative overflow-hidden">
+                <div class="absolute inset-0 opacity-10">
+                    <div class="absolute top-10 right-10 w-40 h-40 bg-[#00b4d8] rounded-full blur-3xl"></div>
+                    <div class="absolute bottom-10 left-10 w-32 h-32 bg-[#00b4d8] rounded-full blur-3xl"></div>
+                </div>
+                <div class="relative z-10">
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
+                        Experience the Quick Repair Wala Difference
+                    </h2>
+                    <p class="text-xl md:text-2xl text-gray-200 mb-8 max-w-2xl mx-auto">
+                        Join thousands of satisfied customers who trust us with their homes. Same-day service available!
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="tel:7400105187" class="bg-[#00b4d8] hover:bg-[#0096c7] text-white px-10 py-5 rounded-full font-bold text-xl transition glow-cyan transform hover:scale-105">
+                            📞 Call 7400105187
+                        </a>
+                        <a href="https://wa.me/917400105187" target="_blank" class="bg-green-500 hover:bg-green-600 text-white px-10 py-5 rounded-full font-bold text-xl transition glow-cyan transform hover:scale-105">
+                             WhatsApp Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#1a365d] text-white mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+            <div class="grid md:grid-cols-4 gap-8 md:gap-12">
+                <div class="md:col-span-2">
+                    <img src="logo.png" alt="Quick Repair Wala Logo" class="h-16 md:h-20 w-auto mb-6 bg-white rounded-lg p-3">
+                    <p class="text-gray-300 text-lg mb-6 max-w-md">
+                        Mumbai's trusted appliance repair experts. 27 years of family legacy, Skill India certified, serving from Mira Road to Bandra.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="https://www.instagram.com/mohammadmaaz_chouhan" target="_blank" class="bg-[#00b4d8] hover:bg-[#0096c7] p-3 rounded-full transition">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6 text-[#00b4d8]">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-300 hover:text-[#00b4d8] transition">Home</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-[#00b4d8] transition">Services</a></li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-[#00b4d8] transition">About Us</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-[#00b4d8] transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6 text-[#00b4d8]">Contact Info</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="text-[#00b4d8] mt-1">📍</span>
+                            <span class="text-gray-300">Mumbai (Mira Road to Bandra)</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-[#00b4d8]">📞</span>
+                            <a href="tel:7400105187" class="text-gray-300 hover:text-[#00b4d8] transition">7400105187</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-[#00b4d8]">✉️</span>
+                            <a href="mailto:mohammadmaazchouhan9@gmail.com" class="text-gray-300 hover:text-[#00b4d8] transition">mohammadmaazchouhan9@gmail.com</a>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-[#00b4d8] mt-1">🕐</span>
+                            <span class="text-gray-300">Mon-Sun: 7:00 AM - 10:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 Quick Repair Wala. All rights reserved.</p>
+                <p class="mt-2 text-sm">27 Years of Trust | Skill India Certified | Serving Mumbai</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/917400105187" target="_blank" class="whatsapp-float bg-green-500 hover:bg-green-600 text-white p-4 md:p-5 rounded-full shadow-2xl transition glow-cyan" aria-label="Chat on WhatsApp">
+        <svg class="w-7 h-7 md:w-8 md:h-8" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Scroll Reveal Animation
+        const scrollReveal = () => {
+            const elements = document.querySelectorAll('.scroll-reveal');
+            elements.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                const windowHeight = window.innerHeight;
+                
+                if (rect.top < windowHeight * 0.85) {
+                    el.classList.add('visible');
+                }
+            });
+        };
+        
+        window.addEventListener('scroll', scrollReveal);
+        window.addEventListener('load', scrollReveal);
+    </script>
+</body>
+</html>
